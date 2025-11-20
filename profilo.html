@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Mio Profilo - Echipa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-left">
+                <h1 class="logo">Echipa</h1>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="profilo.html" class="nav-link active">Profilo</a>
+                    <a href="attivi.html" class="nav-link">Attivi</a>
+                    <a href="team.html" class="nav-link">Team</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <button class="notification-bell" id="notificationBell" title="Notifiche">🔔<span class="notification-badge">3</span></button>
+                <button class="profile-icon" title="Profilo">👤</button>
+            </div>
+        </header>
+
+        <div class="notification-panel" id="notificationPanel">
+            <div class="notification-header">
+                <h3>Notifiche</h3>
+                <button class="close-btn" id="closeNotifications">×</button>
+            </div>
+            <div class="notification-list">
+                <div class="notification-item"><span class="notification-time">5 min fa</span><p>Documenti KYC: Scadenza in 45 giorni</p></div>
+                <div class="notification-item"><span class="notification-time">2 ore fa</span><p>Hai guadagnato $245.50 oggi!</p></div>
+                <div class="notification-item"><span class="notification-time">1 giorno fa</span><p>Nuovo membro nella rete: Gen A +1</p></div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <div class="profile-container">
+                <div class="profile-card">
+                    <div class="profile-avatar">MR</div>
+                    <h1 class="profile-name">Marco Rossi</h1>
+                    <div class="profile-status"><span class="status-dot"></span><span>Attivo</span></div>
+                    <p class="profile-level">T3 - Ambasciatore</p>
+                    <p class="profile-date">Membro dal 15 Nov 2023</p>
+                </div>
+
+                <div class="quick-stats-grid">
+                    <div class="stat-card"><p class="stat-label">Deposito Totale</p><p class="stat-value">$5,000</p></div>
+                    <div class="stat-card"><p class="stat-label">Disponibile</p><p class="stat-value">$2,845.60</p></div>
+                    <div class="stat-card"><p class="stat-label">Guadagni Totali</p><p class="stat-value">$12,450</p></div>
+                    <div class="stat-card"><p class="stat-label">ROI Anno</p><p class="stat-value">187%</p></div>
+                </div>
+
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="finanziario">Finanziario</button>
+                        <button class="tab-btn" data-tab="rendimenti">Rendimenti</button>
+                        <button class="tab-btn" data-tab="commissioni">Commissioni</button>
+                        <button class="tab-btn" data-tab="rete">Rete</button>
+                        <button class="tab-btn" data-tab="dettagli">Dettagli</button>
+                    </div>
+
+                    <div class="tab-content active" id="finanziario">
+                        <div class="accordion">
+                            <div class="accordion-header">💰 Finanziario</div>
+                            <div class="accordion-body">
+                                <p><strong>Deposito Totale:</strong> $5,000 USDT</p>
+                                <p><strong>Disponibile:</strong> $2,845.60 USDT</p>
+                                <p><strong>Limite Giornaliero:</strong> $500 USDT</p>
+                                <p><strong>Rendimento Giornaliero:</strong> 2.8%</p>
+                                <p><strong>Guadagni Totali:</strong> $12,450 USDT</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="rendimenti">
+                        <div class="accordion">
+                            <div class="accordion-header">📈 Rendimenti</div>
+                            <div class="accordion-body">
+                                <p><strong>Ieri:</strong> $140.00 USDT</p>
+                                <p><strong>Questa Settimana:</strong> $980.00 USDT</p>
+                                <p><strong>Questo Mese:</strong> $2,156.80 USDT</p>
+                                <p><strong>Percentuale Rendimento:</strong> 2.8% giornaliero</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="commissioni">
+                        <div class="accordion">
+                            <div class="accordion-header">💸 Commissioni</div>
+                            <div class="accordion-body">
+                                <p><strong>Gen A:</strong> 13% del profitto</p>
+                                <p><strong>Gen B:</strong> 6% del profitto</p>
+                                <p><strong>Gen C:</strong> 3% del profitto</p>
+                                <p><strong>Commissioni Accumulate:</strong> $3,420.00 USDT</p>
+                                <p><strong>Questo Mese:</strong> $845.20 USDT</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="rete">
+                        <div class="accordion">
+                            <div class="accordion-header">👥 Rete Comunitaria</div>
+                            <div class="accordion-body">
+                                <p><strong>Diretti (Gen A):</strong> 12 membri</p>
+                                <p><strong>Generazione B:</strong> 34 membri</p>
+                                <p><strong>Generazione C:</strong> 89 membri</p>
+                                <p><strong>Totale Rete:</strong> 135 persone</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="dettagli">
+                        <div class="accordion">
+                            <div class="accordion-header">📋 Dettagli Completi</div>
+                            <div class="accordion-body">
+                                <p><strong>Status:</strong> Ambasciatore Attivo ⭐</p>
+                                <p><strong>Ultimo Accesso:</strong> Oggi alle 10:45</p>
+                                <p><strong>2FA:</strong> Attivato</p>
+                                <p><strong>Email Verificata:</strong> Sì</p>
+                                <p><strong>Telefono Verificato:</strong> Sì</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="consolidated-notifications">
+                    <h3>Notifiche Importanti</h3>
+                    <div class="notification-item"><span>⚠️</span><p>Documenti KYC: Scadenza in 45 giorni</p></div>
+                    <div class="notification-item"><span>🔔</span><p>Opportunità: Raggiungi T4 con $21,500 in più!</p></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

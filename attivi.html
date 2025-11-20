@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attivi - Echipa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-left">
+                <h1 class="logo">Echipa</h1>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="profilo.html" class="nav-link">Profilo</a>
+                    <a href="attivi.html" class="nav-link active">Attivi</a>
+                    <a href="team.html" class="nav-link">Team</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <button class="notification-bell" id="notificationBell" title="Notifiche">🔔<span class="notification-badge">3</span></button>
+                <button class="profile-icon" title="Profilo">👤</button>
+            </div>
+        </header>
+
+        <div class="notification-panel" id="notificationPanel">
+            <div class="notification-header">
+                <h3>Notifiche</h3>
+                <button class="close-btn" id="closeNotifications">×</button>
+            </div>
+            <div class="notification-list">
+                <div class="notification-item"><span class="notification-time">5 min fa</span><p>Documenti KYC: Scadenza in 45 giorni</p></div>
+                <div class="notification-item"><span class="notification-time">2 ore fa</span><p>Hai guadagnato $245.50 oggi!</p></div>
+                <div class="notification-item"><span class="notification-time">1 giorno fa</span><p>Nuovo membro nella rete: Gen A +1</p></div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <section class="attivi-section">
+                <div class="cumulative-data">
+                    <div class="stat-card"><p class="stat-label">Dimensione</p><p class="stat-value">135</p></div>
+                    <div class="stat-card"><p class="stat-label">Importo</p><p class="stat-value">$12,450</p></div>
+                    <div class="stat-card"><p class="stat-label">Guadagni</p><p class="stat-value">$8,450</p></div>
+                    <div class="stat-card"><p class="stat-label">Ricarica Cum</p><p class="stat-value">$5,200</p></div>
+                </div>
+
+                <div class="period-selector">
+                    <button class="period-btn active" data-period="oggi">Oggi</button>
+                    <button class="period-btn" data-period="settimana">Settimana</button>
+                    <button class="period-btn" data-period="mese">Mese</button>
+                </div>
+
+                <div class="daily-data">
+                    <div class="data-box"><p class="data-label">Guadagni Oggi</p><p class="data-value">$245.50 USDT</p></div>
+                    <div class="data-box"><p class="data-label">Registrati Oggi</p><p class="data-value">5</p></div>
+                </div>
+
+                <button class="view-team-btn">Visualizza Intera Squadra →</button>
+
+                <div class="generation-cards">
+                    <div class="gen-card">
+                        <h4>PRIMA GENERAZIONE</h4>
+                        <p>Attivi: 53 | Utenti totali: 144</p>
+                        <p>Guadagno accumulativo: 8,450 USDT | Commissione: 13%</p>
+                        <p>Ordini attivi: <span class="highlight">3/53</span></p>
+                    </div>
+                    <div class="gen-card">
+                        <h4>SECONDA GENERAZIONE</h4>
+                        <p>Attivi: 34 | Utenti totali: 89</p>
+                        <p>Guadagno accumulativo: 4,200 USDT | Commissione: 6%</p>
+                        <p>Ordini attivi: <span class="highlight">8/34</span></p>
+                    </div>
+                    <div class="gen-card">
+                        <h4>TERZA GENERAZIONE</h4>
+                        <p>Attivi: 12 | Utenti totali: 45</p>
+                        <p>Guadagno accumulativo: 1,280 USDT | Commissione: 3%</p>
+                        <p>Ordini attivi: <span class="highlight">2/12</span></p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

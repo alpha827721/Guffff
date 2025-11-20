@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team - Echipa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-left">
+                <h1 class="logo">Echipa</h1>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link">Dashboard</a>
+                    <a href="profilo.html" class="nav-link">Profilo</a>
+                    <a href="attivi.html" class="nav-link">Attivi</a>
+                    <a href="team.html" class="nav-link active">Team</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <button class="notification-bell" id="notificationBell" title="Notifiche">🔔<span class="notification-badge">3</span></button>
+                <button class="profile-icon" title="Profilo">👤</button>
+            </div>
+        </header>
+
+        <div class="notification-panel" id="notificationPanel">
+            <div class="notification-header">
+                <h3>Notifiche</h3>
+                <button class="close-btn" id="closeNotifications">×</button>
+            </div>
+            <div class="notification-list">
+                <div class="notification-item"><span class="notification-time">5 min fa</span><p>Documenti KYC: Scadenza in 45 giorni</p></div>
+                <div class="notification-item"><span class="notification-time">2 ore fa</span><p>Hai guadagnato $245.50 oggi!</p></div>
+                <div class="notification-item"><span class="notification-time">1 giorno fa</span><p>Nuovo membro nella rete: Gen A +1</p></div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <section class="team-section">
+                <h2>Gestione Team</h2>
+                <p>Visualizza e gestisci la tua squadra su Echipa.</p>
+
+                <div class="team-overview">
+                    <h3>Panoramica Squadra</h3>
+                    <div class="team-stats">
+                        <div class="stat-box"><span class="stat-number">135</span><span class="stat-name">Membri Totali</span></div>
+                        <div class="stat-box"><span class="stat-number">12</span><span class="stat-name">Diretti (Gen A)</span></div>
+                        <div class="stat-box"><span class="stat-number">34</span><span class="stat-name">Generazione B</span></div>
+                        <div class="stat-box"><span class="stat-number">89</span><span class="stat-name">Generazione C</span></div>
+                    </div>
+                </div>
+
+                <div class="team-generations">
+                    <h3>Struttura Generazioni</h3>
+                    <div class="generation-panel">
+                        <h4>📊 Prima Generazione (Diretti)</h4>
+                        <p><strong>Totale:</strong> 12 membri</p>
+                        <p><strong>Commissione:</strong> 13% del loro profitto</p>
+                        <p><strong>Guadagni Accumulati:</strong> $8,450 USDT</p>
+                    </div>
+                    <div class="generation-panel">
+                        <h4>📊 Seconda Generazione</h4>
+                        <p><strong>Totale:</strong> 34 membri</p>
+                        <p><strong>Commissione:</strong> 6% del loro profitto</p>
+                        <p><strong>Guadagni Accumulati:</strong> $4,200 USDT</p>
+                    </div>
+                    <div class="generation-panel">
+                        <h4>📊 Terza Generazione</h4>
+                        <p><strong>Totale:</strong> 89 membri</p>
+                        <p><strong>Commissione:</strong> 3% del loro profitto</p>
+                        <p><strong>Guadagni Accumulati:</strong> $1,280 USDT</p>
+                    </div>
+                </div>
+
+                <div class="invite-section">
+                    <h3>Invita Nuovi Membri</h3>
+                    <p>Condividi il tuo link di referral per aggiungere nuovi membri alla tua squadra.</p>
+                    <div class="referral-box">
+                        <input type="text" value="https://echipa.app/ref/marco_rossi_12345" readonly>
+                        <button class="copy-btn">Copia</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

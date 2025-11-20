@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Echipa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="header-left">
+                <h1 class="logo">Echipa</h1>
+                <nav class="nav-menu">
+                    <a href="index.html" class="nav-link active">Dashboard</a>
+                    <a href="profilo.html" class="nav-link">Profilo</a>
+                    <a href="attivi.html" class="nav-link">Attivi</a>
+                    <a href="team.html" class="nav-link">Team</a>
+                </nav>
+            </div>
+            <div class="header-right">
+                <button class="notification-bell" id="notificationBell" title="Notifiche">🔔<span class="notification-badge">3</span></button>
+                <button class="profile-icon" title="Profilo">👤</button>
+            </div>
+        </header>
+
+        <div class="notification-panel" id="notificationPanel">
+            <div class="notification-header">
+                <h3>Notifiche</h3>
+                <button class="close-btn" id="closeNotifications">×</button>
+            </div>
+            <div class="notification-list">
+                <div class="notification-item"><span class="notification-time">5 min fa</span><p>Documenti KYC: Scadenza in 45 giorni</p></div>
+                <div class="notification-item"><span class="notification-time">2 ore fa</span><p>Hai guadagnato $245.50 oggi!</p></div>
+                <div class="notification-item"><span class="notification-time">1 giorno fa</span><p>Nuovo membro nella rete: Gen A +1</p></div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <section class="dashboard-section">
+                <h2>Benvenuto, Marco! 👋</h2>
+                <p>Accedi alle sezioni del tuo profilo e gestisci la tua attività su Echipa.</p>
+                <div class="quick-actions">
+                    <a href="profilo.html" class="action-card"><span class="action-icon">👤</span><h3>Il Mio Profilo</h3><p>Panoramica, Documenti, Sicurezza</p></a>
+                    <a href="attivi.html" class="action-card"><span class="action-icon">📊</span><h3>Attivi</h3><p>Guadagni e Registrazioni</p></a>
+                    <a href="team.html" class="action-card"><span class="action-icon">👥</span><h3>Team</h3><p>Squadra e Commissioni</p></a>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
